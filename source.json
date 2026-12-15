@@ -4,8 +4,13 @@
   "version": "v18",
   "commit_sha": "a1fc55906be92612782934c70e3985b940bd0165",
   "url": "https://github.com/gabrielfalcao/pyenv-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/gabrielfalcao/pyenv-action/v18/sha256-4e37a31ffd5eef7d1a86f8d2c4d55401dd25f0eccb1b2f9cac753238bb32cda1.tar.gz",
+    "sha256": "4e37a31ffd5eef7d1a86f8d2c4d55401dd25f0eccb1b2f9cac753238bb32cda1",
+    "size_bytes": 291106
+  }
 }
